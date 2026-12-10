@@ -1,0 +1,5 @@
+site_name: LedgerRowKit Docs
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
